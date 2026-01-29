@@ -1,0 +1,20 @@
+#form {font-size: medium;
+    padding: 20px;
+    margin: 20px;
+    border: 1px solid black;
+    border-radius: 5px;
+    background-color: blue;
+}
+#navigation {background-color: black;
+    padding: 10px;
+    margin: 10px;
+    border: 1px solid black;
+    border-radius: 5px;
+}
+#about {font-size: small;
+    padding: 20px;
+    margin: 20px;
+    border: 1px solid black;
+    border-radius: 5px;
+    background-color: blue;
+}
